@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CHARUSAT Club Showcase</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .clubs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            margin: 10px;
+            border: 1px solid gray;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card:hover {
+            box-shadow: 0 0 10px gray;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px;
+        }
+
+        .gallery img {
+            width: 200px;
+            height: 130px;
+            padding: 5px;
+            border: 2px solid gray;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CHARUSAT</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#clubs">Clubs</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<h2 align="center">Our Clubs</h2>
+
+<section class="clubs" id="clubs">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+        <h3>Technical Club</h3>
+        <p>Learn new technologies and improve technical skills.</p>
+        <button>View Details</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4">
+        <h3>Coding Club</h3>
+        <p>Practice programming and participate in coding events.</p>
+        <button>View Details</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e">
+        <h3>Robotics Club</h3>
+        <p>Build robots and learn about automation.</p>
+        <button>View Details</button>
+    </div>
+
+</section>
+
+<h2 align="center">Club Gallery</h2>
+
+<section class="gallery" id="gallery">
+    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998">
+    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72">
+    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4">
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+</section>
+
+<footer id="contact">
+    CHARUSAT, Anand<br>
+    College Club Activities - 2026
+</footer>
+
+</body>
+</html>git remote add origin https://github.com/Neetsavani/d26dcs166.git
+git branch -M main
+git push -u origin main
